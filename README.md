@@ -14,5 +14,6 @@ A Flutter app built as part of a technical assignment. It fetches posts from a R
 Run these commands to start the project:
 
 flutter pub get
+
 flutter run
 
