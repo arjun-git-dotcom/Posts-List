@@ -1,16 +1,20 @@
-# posts_list
+# Posts-List
 
-A new Flutter project.
+A Flutter app built as part of a technical assignment. It fetches posts from a REST API using proper pagination and displays them with smooth UI updates using the BLoC architecture.
+
+## Features
+- Pagination with API requests
+- Shimmer loading placeholders
+- Pull-to-refresh
+- Graceful error handling
+- Dedicated Post Details screen
+- Clean folder structure with BLoC and Repository pattern
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is a starting point for learning Flutter state management and API handling.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+For Flutter documentation and tutorials:
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter Cookbook](https://docs.flutter.dev/cookbook)
+- [Flutter Documentation](https://docs.flutter.dev/)
