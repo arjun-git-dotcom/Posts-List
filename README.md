@@ -11,10 +11,8 @@ A Flutter app built as part of a technical assignment. It fetches posts from a R
 - Clean folder structure with BLoC and Repository pattern
 
 ## Getting Started
+Run these commands to start the project:
 
-This project is a starting point for learning Flutter state management and API handling.
+flutter pub get
+flutter run
 
-For Flutter documentation and tutorials:
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter Cookbook](https://docs.flutter.dev/cookbook)
-- [Flutter Documentation](https://docs.flutter.dev/)
